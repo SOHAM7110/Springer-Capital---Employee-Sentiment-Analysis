@@ -1,4 +1,4 @@
-"""Text cleaning and VADER-based sentiment labelling."""
+
 import re, quopri
 import numpy as np
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
